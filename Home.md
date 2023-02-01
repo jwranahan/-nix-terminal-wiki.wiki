@@ -1,6 +1,6 @@
 | Command | Flags/Params |  Author |  Description/Notes                                         |                 
 | ------- | ------------ | ------- |  --------------------------------------------------------- |
-| [cat](https://github.com/jwranahan/-nix-terminal-wiki/wiki/#cat)| file| Jacob Ranahan|  Concatenates a file(s) and displays results|
+| [cat](https://github.com/jwranahan/-nix-terminal-wiki/wiki/#cat)| file| Prof. Diekhoff |  Concatenates a file(s) and displays results|
 |  |-n \<number>  |  | Set the number of lines to read from the file   |   
 |  |file1.txt file2.txt  |  |   |       
 |[cd](https://github.com/jwranahan/-nix-terminal-wiki/wiki/#cd)| directory |Jacob Ranahan| Changes your active directory by specifying file paths in your drive   | 
@@ -11,7 +11,7 @@
 |[cp](https://github.com/jwranahan/-nix-terminal-wiki/wiki/#cp)| file1 file2 |Jacob Ranahan| Copy a file and it's contents with a new name | 
 |[grep](https://github.com/jwranahan/-nix-terminal-wiki/wiki/#grep)| keyword file |Jacob Ranahan| Search for a specified pattern of characters and display them | 
 |  |-l  | Jacob Ranahan | Displays filenames only |    
-|[head](https://github.com/jwranahan/-nix-terminal-wiki/wiki/#head)| file |Jacob Ranahan| This is a different command that links to its position on this wiki page   | 
+|[head](https://github.com/jwranahan/-nix-terminal-wiki/wiki/#head)| file |Jacob Ranahan| Displays the first 10 lines of a file | 
 |  |-n| Jacob Ranahan | Specify the amount of lines shown |   
 |[help](https://github.com/jwranahan/-nix-terminal-wiki/wiki/#help)| command |Jacob Ranahan| Displays a help page for a specified command | 
 |[history](https://github.com/jwranahan/-nix-terminal-wiki/wiki/#history)|  |Jacob Ranahan| Shows your command line history | 
