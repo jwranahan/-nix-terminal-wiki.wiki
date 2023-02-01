@@ -3,7 +3,7 @@
 | [cat](https://github.com/jwranahan/-nix-terminal-wiki/wiki/#cat)| file| Jacob Ranahan|  Concatenates a file(s) and displays results|
 |  |-n \<number>  |  | Set the number of lines to read from the file   |   
 |  |file1.txt file2.txt  |  |   |       
-|[cd](https://github.com/jwranahan/-nix-terminal-wiki/wiki/#cd)| directory |Jacob Ranahan| This is a different command that links to its position on this wiki page   | 
+|[cd](https://github.com/jwranahan/-nix-terminal-wiki/wiki/#cd)| directory |Jacob Ranahan| Changes your active directory by specifying file paths in your drive   | 
 |  |no input|  |   |    
 |  |~|  |   |    
 |  |..|  |   |    
@@ -65,19 +65,23 @@ You can also use the command to concatenate multiple files and display the resul
 ![image](https://user-images.githubusercontent.com/116583927/215142733-98edf031-5a67-43a2-beee-fa6722af9a12.png)
  
 # Cd
+Allows users to change the command lines active directory, meaning you can access files located in any part of your computer. File in another spot from where you are? Cd will help you get there!
 
 ## Flags and Parameters  
 ### Directory  
-blah blah blah   
+By typing a specific directory after cd, you can navigate to that specified directory. Directory can infer current location if part is typed. 
+![image](cd dir image)   
  
 ### No Input 
-more blah blah 
+Just typing cd while in any directory will bring you back to your root directory.
 
 ### ~ 
-more blah blah 
+Same as no input, will take you home, but you look fancier with this ~.
 
 ### .. 
-more blah blah 
+Moves your directory back one space in your current file path. Example:
+C://AU/NetworkSecurity$ cd ..
+C://AU$
 
 # Chmod
 
