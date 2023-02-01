@@ -1,6 +1,6 @@
 | Command | Flags/Params |  Author |  Description/Notes                                         |                 
 | ------- | ------------ | ------- |  --------------------------------------------------------- |
-| [cat](https://github.com/jwranahan/-nix-terminal-wiki/wiki/_new#cat)| file| Jacob Ranahan|  Concatenates a file(s) and displays results|
+| [cat](https://github.com/jwranahan/-nix-terminal-wiki/wiki/#cat)| file| Jacob Ranahan|  Concatenates a file(s) and displays results|
 |  |-n \<number>  |  | Set the number of lines to read from the file   |   
 |  |file1.txt file2.txt  |  |   |       
 |[cd](https://github.com/jwranahan/-nix-terminal-wiki/wiki/_new#cd)| directory |Jacob Ranahan| This is a different command that links to its position on this wiki page   | 
