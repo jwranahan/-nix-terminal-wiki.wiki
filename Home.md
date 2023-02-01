@@ -4,9 +4,16 @@
 |  |-n \<number>  |  | Set the number of lines to read from the file   |   
 |  |file1.txt file2.txt  |  |   |       
 |[cd](https://github.com/jwranahan/-nix-terminal-wiki/wiki/#cd)| directory |Jacob Ranahan| This is a different command that links to its position on this wiki page   | 
+|  |<no input>|  |   |    
+|  |~|  |   |    
+|  |..|  |   |    
 |[chmod](https://github.com/jwranahan/-nix-terminal-wiki/wiki/#chmod)|  |Jacob Ranahan|This is a different command that links to its position on this wiki page   | 
+|  |file/dir  |  |   |    
 |[cp](https://github.com/jwranahan/-nix-terminal-wiki/wiki/#cp)| directory |Jacob Ranahan| This is a different command that links to its position on this wiki page   | 
+|  |file1 file2  |  |   |    
 |[grep](https://github.com/jwranahan/-nix-terminal-wiki/wiki/#grep)| directory |Jacob Ranahan| This is a different command that links to its position on this wiki page   | 
+|  |keyword file  |  |   |    
+|  |-l  |  |   |    
 |[head](https://github.com/jwranahan/-nix-terminal-wiki/wiki/#head)| directory |Jacob Ranahan| This is a different command that links to its position on this wiki page   | 
 |[help](https://github.com/jwranahan/-nix-terminal-wiki/wiki/#help)| directory |Jacob Ranahan| This is a different command that links to its position on this wiki page   | 
 |[history](https://github.com/jwranahan/-nix-terminal-wiki/wiki/#history)| directory |Jacob Ranahan| This is a different command that links to its position on this wiki page   | 
