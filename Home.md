@@ -1,0 +1,45 @@
+| Command | Flags/Params |  Author |  Description/Notes                                         |                 
+| ------- | ------------ | ------- |  --------------------------------------------------------- |
+| [cat](https://github.com/jwranahan/-nix-terminal-wiki/wiki/_new#cat)| file| Your Name|  Concatenates a file(s) and displays results|
+|  |-n \<number>  |  | Set the number of lines to read from the file   |   
+|  |file1.txt file2.txt  |  |   |       
+|[another command here](https://URLGoesHere.com)  |  |Your Name|This is a different command that links to its position on this wiki page   | 
+|[another command here](https://URLGoesHere.com)  |  |Your Name|This is a different command that links to its position on this wiki page   | 
+|other commands go here  |  |  | copy and paste the bars below (look at the markdown) to make new lines  | 
+|  |  |  |   |       
+ 
+ 
+# Cat
+The 'cat' command in the *nix terminal is used to concatenate and display the contents of one or more files. It can also be used to create new files or to append the contents of one file to another. The command can be used in the following way:  
+`cat [options] [file_name(s)]`  
+ 
+For example, to display the contents of a file named 'test2.txt', you would enter:  
+`cat test2.txt`  
+ 
+![image](https://user-images.githubusercontent.com/116583927/215142292-31a76dff-d220-45b6-b3f7-caaf6f058879.png)
+ 
+## Flags and parameters  
+### -n
+The -n flag is an option for the 'cat' command that causes it to number each line of the output. This is useful when displaying the contents of a file, as it allows you to easily reference specific lines of the file. For example, if you wanted to display the contents of a file named 'test.txt' with line numbers, you would enter:  
+`cat -n test.txt`
+ 
+This would display the contents of the file with line numbers in front of each line, like this:
+![image](https://user-images.githubusercontent.com/116583927/215142855-cb3466e4-f935-42e3-aa1e-6445aa248687.png)  
+ 
+### multiple files
+You can also use the command to concatenate multiple files and display the result, for example:  
+`cat file1.txt file2.txt`  
+![image](https://user-images.githubusercontent.com/116583927/215142733-98edf031-5a67-43a2-beee-fa6722af9a12.png)
+ 
+ 
+ 
+ 
+# Another command
+Here I talk about a different command.  
+ 
+## Flags and Parameters  
+### flag 1  
+blah blah blah   
+ 
+### flag 2  
+more blah blah 
