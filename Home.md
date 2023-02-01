@@ -1,10 +1,27 @@
 | Command | Flags/Params |  Author |  Description/Notes                                         |                 
 | ------- | ------------ | ------- |  --------------------------------------------------------- |
-| [cat](https://github.com/jwranahan/-nix-terminal-wiki/wiki/_new#cat)| file| Your Name|  Concatenates a file(s) and displays results|
+| [cat](https://github.com/jwranahan/-nix-terminal-wiki/wiki/_new#cat)| file| Jacob Ranahan|  Concatenates a file(s) and displays results|
 |  |-n \<number>  |  | Set the number of lines to read from the file   |   
 |  |file1.txt file2.txt  |  |   |       
-|[another command here](https://URLGoesHere.com)  |  |Your Name|This is a different command that links to its position on this wiki page   | 
-|[another command here](https://URLGoesHere.com)  |  |Your Name|This is a different command that links to its position on this wiki page   | 
+|[cd](https://github.com/jwranahan/-nix-terminal-wiki/wiki/_new#cd)  | directory |Jacob Ranahan| This is a different command that links to its position on this wiki page   | 
+|[chmod](https://URLGoesHere.com)  |  |Jacob Ranahan|This is a different command that links to its position on this wiki page   | 
+|[cp](https://github.com/jwranahan/-nix-terminal-wiki/wiki/_new#cd)  | directory |Jacob Ranahan| This is a different command that links to its position on this wiki page   | 
+|[grep](https://github.com/jwranahan/-nix-terminal-wiki/wiki/_new#cd)  | directory |Jacob Ranahan| This is a different command that links to its position on this wiki page   | 
+|[head](https://github.com/jwranahan/-nix-terminal-wiki/wiki/_new#cd)  | directory |Jacob Ranahan| This is a different command that links to its position on this wiki page   | 
+|[help](https://github.com/jwranahan/-nix-terminal-wiki/wiki/_new#cd)  | directory |Jacob Ranahan| This is a different command that links to its position on this wiki page   | 
+|[history](https://github.com/jwranahan/-nix-terminal-wiki/wiki/_new#cd)  | directory |Jacob Ranahan| This is a different command that links to its position on this wiki page   | 
+|[less](https://github.com/jwranahan/-nix-terminal-wiki/wiki/_new#cd)  | directory |Jacob Ranahan| This is a different command that links to its position on this wiki page   | 
+|[ls](https://github.com/jwranahan/-nix-terminal-wiki/wiki/_new#cd)  | directory |Jacob Ranahan| This is a different command that links to its position on this wiki page   | 
+|[mkdir](https://github.com/jwranahan/-nix-terminal-wiki/wiki/_new#cd)  | directory |Jacob Ranahan| This is a different command that links to its position on this wiki page   | 
+|[md](https://github.com/jwranahan/-nix-terminal-wiki/wiki/_new#cd)  | directory |Jacob Ranahan| This is a different command that links to its position on this wiki page   | 
+|[pwd](https://github.com/jwranahan/-nix-terminal-wiki/wiki/_new#cd)  | directory |Jacob Ranahan| This is a different command that links to its position on this wiki page   | 
+|[rm](https://github.com/jwranahan/-nix-terminal-wiki/wiki/_new#cd)  | directory |Jacob Ranahan| This is a different command that links to its position on this wiki page   | 
+|[split](https://github.com/jwranahan/-nix-terminal-wiki/wiki/_new#cd)  | directory |Jacob Ranahan| This is a different command that links to its position on this wiki page   | 
+|[sort](https://github.com/jwranahan/-nix-terminal-wiki/wiki/_new#cd)  | directory |Jacob Ranahan| This is a different command that links to its position on this wiki page   | 
+|[tail](https://github.com/jwranahan/-nix-terminal-wiki/wiki/_new#cd)  | directory |Jacob Ranahan| This is a different command that links to its position on this wiki page   | 
+|[touch](https://github.com/jwranahan/-nix-terminal-wiki/wiki/_new#cd)  | directory |Jacob Ranahan| This is a different command that links to its position on this wiki page   | 
+|[!](https://github.com/jwranahan/-nix-terminal-wiki/wiki/_new#cd)  | directory |Jacob Ranahan| This is a different command that links to its position on this wiki page   | 
+|[who](https://github.com/jwranahan/-nix-terminal-wiki/wiki/_new#cd)  | directory |Jacob Ranahan| This is a different command that links to its position on this wiki page   | 
 |other commands go here  |  |  | copy and paste the bars below (look at the markdown) to make new lines  | 
 |  |  |  |   |       
  
