@@ -136,22 +136,30 @@ ls
 source_file, new_file
 
 # Grep
+The Grep command allows the user to search for specific patterns of characters throughout any files or text, allowing for quick location finding.
 
 ## Flags and Parameters  
 ### Keyword file  
-blah blah blah   
+By specifying a keyword or file, grep will search through your current directory paths to find any matches to what you've typed.  
  
 ### -l 
-more blah blah 
+Narrows down your search so your results are just filenames 
+
+![grep](https://user-images.githubusercontent.com/72990143/216176251-2f8d8617-f6f9-474f-9e59-ba8c5ec6d59b.JPG)
 
 # Head
+This command has an opposite, being tail, and will allow you to see the first ten lines by default of any file specified. This allows you to know the contents of a file without opening it.
 
 ## Flags and Parameters  
 ### file  
-blah blah blah   
+Will open and display on the command line the first 10 lines of any specified file.
+
+![head](https://user-images.githubusercontent.com/72990143/216177275-4549700c-9e26-4658-9a36-8b30fb17a8a2.JPG)
  
 ### -n  
-more blah blah 
+Allows for specification in the number of lines called.
+
+![headn](https://user-images.githubusercontent.com/72990143/216177402-8d9bef34-47a7-4cdc-bb66-0c7b6298c426.JPG)
 
 # Help
 
