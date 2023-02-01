@@ -48,7 +48,7 @@ You can also use the command to concatenate multiple files and display the resul
 `cat file1.txt file2.txt`  
 ![image](https://user-images.githubusercontent.com/116583927/215142733-98edf031-5a67-43a2-beee-fa6722af9a12.png)
  
-#cd
+# Cd
 
 ## Flags and Parameters  
 ### flag 1  
@@ -57,7 +57,7 @@ blah blah blah
 ### flag 2  
 more blah blah 
 
-#chmod
+# Chmod
 
 ## Flags and Parameters  
 ### flag 1  
@@ -66,7 +66,7 @@ blah blah blah
 ### flag 2  
 more blah blah 
 
-#cp
+# Cp
 
 ## Flags and Parameters  
 ### flag 1  
@@ -75,7 +75,7 @@ blah blah blah
 ### flag 2  
 more blah blah 
 
-#grep
+# Grep
 
 ## Flags and Parameters  
 ### flag 1  
@@ -84,7 +84,7 @@ blah blah blah
 ### flag 2  
 more blah blah 
 
-#head
+# Head
 
 ## Flags and Parameters  
 ### flag 1  
@@ -93,7 +93,7 @@ blah blah blah
 ### flag 2  
 more blah blah 
 
-#help
+# Help
 
 ## Flags and Parameters  
 ### flag 1  
@@ -102,7 +102,7 @@ blah blah blah
 ### flag 2  
 more blah blah 
 
-#history
+# History
 
 ## Flags and Parameters  
 ### flag 1  
@@ -111,7 +111,7 @@ blah blah blah
 ### flag 2  
 more blah blah 
 
-#less
+# Less
 
 ## Flags and Parameters  
 ### flag 1  
@@ -120,7 +120,7 @@ blah blah blah
 ### flag 2  
 more blah blah 
 
-#ls
+# Ls
 
 ## Flags and Parameters  
 ### flag 1  
@@ -129,7 +129,7 @@ blah blah blah
 ### flag 2  
 more blah blah 
 
-#mkdir
+# Mkdir
 
 ## Flags and Parameters  
 ### flag 1  
@@ -138,7 +138,7 @@ blah blah blah
 ### flag 2  
 more blah blah 
 
-#mv
+# Mv
 
 ## Flags and Parameters  
 ### flag 1  
@@ -147,7 +147,7 @@ blah blah blah
 ### flag 2  
 more blah blah 
 
-#pwd
+# Pwd
 
 ## Flags and Parameters  
 ### flag 1  
@@ -156,7 +156,7 @@ blah blah blah
 ### flag 2  
 more blah blah 
 
-#rm
+# Rm
 
 ## Flags and Parameters  
 ### flag 1  
@@ -165,7 +165,7 @@ blah blah blah
 ### flag 2  
 more blah blah 
 
-#split
+# Split
 
 ## Flags and Parameters  
 ### flag 1  
@@ -174,7 +174,7 @@ blah blah blah
 ### flag 2  
 more blah blah 
 
-#sort
+# Sort
 
 ## Flags and Parameters  
 ### flag 1  
@@ -183,7 +183,7 @@ blah blah blah
 ### flag 2  
 more blah blah 
 
-#tail
+# Tail
 
 ## Flags and Parameters  
 ### flag 1  
@@ -192,7 +192,7 @@ blah blah blah
 ### flag 2  
 more blah blah 
 
-#touch
+# Touch
 
 ## Flags and Parameters  
 ### flag 1  
@@ -201,7 +201,7 @@ blah blah blah
 ### flag 2  
 more blah blah 
 
-#!
+# !
 
 ## Flags and Parameters  
 ### flag 1  
