@@ -4,10 +4,10 @@
 |  |-n \<number>  |  | Set the number of lines to read from the file   |   
 |  |file1.txt file2.txt  |  |   |       
 |[cd](https://github.com/jwranahan/-nix-terminal-wiki/wiki/#cd)| directory |Jacob Ranahan| Changes your active directory by specifying file paths in your drive   | 
-|  |no input|  |   |    
-|  |~|  |   |    
-|  |..|  |   |    
-|[chmod](https://github.com/jwranahan/-nix-terminal-wiki/wiki/#chmod)| file/dir |Jacob Ranahan|This is a different command that links to its position on this wiki page   |  
+|  |no input|  | Moves your directory back to the root directory |    
+|  |~|  | Moves your directory back to the root directory |    
+|  |..|  | Moves your directory back one file path |    
+|[chmod](https://github.com/jwranahan/-nix-terminal-wiki/wiki/#chmod)| file/dir |Jacob Ranahan| Allows for file permission changes using different flags for read write and execute |  
 |[cp](https://github.com/jwranahan/-nix-terminal-wiki/wiki/#cp)| file1 file2 |Jacob Ranahan| This is a different command that links to its position on this wiki page   | 
 |[grep](https://github.com/jwranahan/-nix-terminal-wiki/wiki/#grep)| keyword file |Jacob Ranahan| This is a different command that links to its position on this wiki page   | 
 |  |-l  |  |   |    
@@ -85,10 +85,31 @@ C://AU/NetworkSecurity$ cd ..
 C://AU$
 
 # Chmod
+This command allows for every in depth file permission setting, if you have user permission yourself, you can change the access permissions of specified files, folders, and directories. Using a Who, What, and Which system to specify the permissions, each category is defined as follows:
+
+## Who
+U - User/Owner of the file
+G - Group/Members of the group who owns the file
+O - Others/People not in the above groups
+A - All
+
+## What
++ - Add permissions
+- - Remove permissions
+= - Sets permission and removes others
+
+## Which
+r - Read permissions
+w - Write permissions
+x - Execute permissions
+
+Each of these work together to assign permissions to files and directories
 
 ## Flags and Parameters  
 ### File/dir
-blah blah blah   
+The command in action with the flags mentioned above will look as follows:
+
+![chmod](https://user-images.githubusercontent.com/72990143/216161616-2dea842a-bb4b-4639-a695-5eeb45b7efdf.JPG)
 
 # Cp
 
