@@ -89,18 +89,25 @@ This command allows for every in depth file permission setting, if you have user
 
 ## Who
 U - User/Owner of the file
+
 G - Group/Members of the group who owns the file
+
 O - Others/People not in the above groups
+
 A - All
 
 ## What
 + - Add permissions
+
 - - Remove permissions
+
 = - Sets permission and removes others
 
 ## Which
 r - Read permissions
+
 w - Write permissions
+
 x - Execute permissions
 
 Each of these work together to assign permissions to files and directories
@@ -112,10 +119,21 @@ The command in action with the flags mentioned above will look as follows:
 ![chmod](https://user-images.githubusercontent.com/72990143/216161616-2dea842a-bb4b-4639-a695-5eeb45b7efdf.JPG)
 
 # Cp
+Simply put, this command is a copy command. It takes a file and makes an exact copy of it under a different name. If the second file (The destination file) does not exist on execution, it will be created.
 
 ## Flags and Parameters  
 ### File 1 file 2  
-blah blah blah   
+The command will look and act as follows: 
+
+ls
+
+source_file
+
+cp source_file new_file
+
+ls
+
+source_file, new_file
 
 # Grep
 
