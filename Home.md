@@ -10,16 +10,16 @@
 |[chmod](https://github.com/jwranahan/-nix-terminal-wiki/wiki/#chmod)| file/dir |Jacob Ranahan| Allows for file permission changes using different flags for read write and execute |  
 |[cp](https://github.com/jwranahan/-nix-terminal-wiki/wiki/#cp)| file1 file2 |Jacob Ranahan| Copy a file and it's contents with a new name | 
 |[grep](https://github.com/jwranahan/-nix-terminal-wiki/wiki/#grep)| keyword file |Jacob Ranahan| Search for a specified pattern of characters and display them | 
-|  |-l  |  | Displays filenames only |    
+|  |-l  | Jacob Ranahan | Displays filenames only |    
 |[head](https://github.com/jwranahan/-nix-terminal-wiki/wiki/#head)| file |Jacob Ranahan| This is a different command that links to its position on this wiki page   | 
-|  |-n|  |   |   
+|  |-n| Jacob Ranahan | Specify the amount of lines shown |   
 |[help](https://github.com/jwranahan/-nix-terminal-wiki/wiki/#help)| command |Jacob Ranahan| Displays a help page for a specified command | 
 |[history](https://github.com/jwranahan/-nix-terminal-wiki/wiki/#history)|  |Jacob Ranahan| Shows your command line history | 
 |[less](https://github.com/jwranahan/-nix-terminal-wiki/wiki/#less)| file |Jacob Ranahan| Reads through text files one page at a time | 
-|[ls](https://github.com/jwranahan/-nix-terminal-wiki/wiki/#ls)|  |Jacob Ranahan| This is a different command that links to its position on this wiki page   | 
-|  |-a|  |   |   
-|  |-l|  |   |   
-|  |-h|  |   |   
+|[ls](https://github.com/jwranahan/-nix-terminal-wiki/wiki/#ls)|  |Jacob Ranahan| List files inside your current directory | 
+|  |-a| Jacob Ranahan | Print all hidden files in directory |   
+|  |-l| Jacob Ranahan | Print more information about each file in the directory |   
+|  |-h| Jacob Ranahan | Prints file sizes in a readable format (kb, mb, gb, etc) |   
 |[mkdir](https://github.com/jwranahan/-nix-terminal-wiki/wiki/#mkdir)| directory |Jacob Ranahan| This is a different command that links to its position on this wiki page   | 
 |[mv](https://github.com/jwranahan/-nix-terminal-wiki/wiki/#mv)| file1 file2 |Jacob Ranahan| This is a different command that links to its position on this wiki page   | 
 |[pwd](https://github.com/jwranahan/-nix-terminal-wiki/wiki/#pwd)|  |Jacob Ranahan| This is a different command that links to its position on this wiki page   | 
