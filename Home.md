@@ -57,7 +57,7 @@ blah blah blah
 ### flag 2  
 more blah blah 
 
-#cd
+#chmod
 
 ## Flags and Parameters  
 ### flag 1  
@@ -66,7 +66,7 @@ blah blah blah
 ### flag 2  
 more blah blah 
 
-#cd
+#cp
 
 ## Flags and Parameters  
 ### flag 1  
@@ -75,7 +75,7 @@ blah blah blah
 ### flag 2  
 more blah blah 
 
-#cd
+#grep
 
 ## Flags and Parameters  
 ### flag 1  
@@ -84,7 +84,7 @@ blah blah blah
 ### flag 2  
 more blah blah 
 
-#cd
+#head
 
 ## Flags and Parameters  
 ### flag 1  
@@ -93,7 +93,7 @@ blah blah blah
 ### flag 2  
 more blah blah 
 
-#cd
+#help
 
 ## Flags and Parameters  
 ### flag 1  
@@ -102,7 +102,7 @@ blah blah blah
 ### flag 2  
 more blah blah 
 
-#cd
+#history
 
 ## Flags and Parameters  
 ### flag 1  
@@ -111,7 +111,7 @@ blah blah blah
 ### flag 2  
 more blah blah 
 
-#cd
+#less
 
 ## Flags and Parameters  
 ### flag 1  
@@ -120,7 +120,7 @@ blah blah blah
 ### flag 2  
 more blah blah 
 
-#cd
+#ls
 
 ## Flags and Parameters  
 ### flag 1  
@@ -129,7 +129,7 @@ blah blah blah
 ### flag 2  
 more blah blah 
 
-#cd
+#mkdir
 
 ## Flags and Parameters  
 ### flag 1  
@@ -138,7 +138,7 @@ blah blah blah
 ### flag 2  
 more blah blah 
 
-#cd
+#mv
 
 ## Flags and Parameters  
 ### flag 1  
@@ -147,7 +147,7 @@ blah blah blah
 ### flag 2  
 more blah blah 
 
-#cd
+#pwd
 
 ## Flags and Parameters  
 ### flag 1  
@@ -156,7 +156,7 @@ blah blah blah
 ### flag 2  
 more blah blah 
 
-#cd
+#rm
 
 ## Flags and Parameters  
 ### flag 1  
@@ -165,7 +165,7 @@ blah blah blah
 ### flag 2  
 more blah blah 
 
-#cd
+#split
 
 ## Flags and Parameters  
 ### flag 1  
@@ -174,7 +174,7 @@ blah blah blah
 ### flag 2  
 more blah blah 
 
-#cd
+#sort
 
 ## Flags and Parameters  
 ### flag 1  
@@ -183,7 +183,7 @@ blah blah blah
 ### flag 2  
 more blah blah 
 
-#cd
+#tail
 
 ## Flags and Parameters  
 ### flag 1  
@@ -192,7 +192,7 @@ blah blah blah
 ### flag 2  
 more blah blah 
 
-#cd
+#touch
 
 ## Flags and Parameters  
 ### flag 1  
@@ -201,7 +201,7 @@ blah blah blah
 ### flag 2  
 more blah blah 
 
-#cd
+#!
 
 ## Flags and Parameters  
 ### flag 1  
@@ -211,9 +211,7 @@ blah blah blah
 more blah blah 
 
 
- 
- 
-# Another command
+# Who
 Here I talk about a different command.  
  
 ## Flags and Parameters  
