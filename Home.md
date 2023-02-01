@@ -70,7 +70,7 @@ Allows users to change the command lines active directory, meaning you can acces
 ## Flags and Parameters  
 ### Directory  
 By typing a specific directory after cd, you can navigate to that specified directory. Directory can infer current location if part is typed. 
-![image](cd dir image)   
+![cd dir](https://user-images.githubusercontent.com/72990143/216158697-a2d7cb84-e141-4576-aa51-9797d52e8179.JPG)
  
 ### No Input 
 Just typing cd while in any directory will bring you back to your root directory.
