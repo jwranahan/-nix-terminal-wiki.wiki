@@ -5,17 +5,17 @@
 |  |file1.txt file2.txt  |  |   |       
 |[cd](https://github.com/jwranahan/-nix-terminal-wiki/wiki/#cd)| directory |Jacob Ranahan| Changes your active directory by specifying file paths in your drive   | 
 |  |no input|  | Moves your directory back to the root directory |    
-|  |~|  | Moves your directory back to the root directory |    
+|  |~|  | Moves your directory back to the root directory but with a ~ |    
 |  |..|  | Moves your directory back one file path |    
 |[chmod](https://github.com/jwranahan/-nix-terminal-wiki/wiki/#chmod)| file/dir |Jacob Ranahan| Allows for file permission changes using different flags for read write and execute |  
-|[cp](https://github.com/jwranahan/-nix-terminal-wiki/wiki/#cp)| file1 file2 |Jacob Ranahan| This is a different command that links to its position on this wiki page   | 
-|[grep](https://github.com/jwranahan/-nix-terminal-wiki/wiki/#grep)| keyword file |Jacob Ranahan| This is a different command that links to its position on this wiki page   | 
-|  |-l  |  |   |    
+|[cp](https://github.com/jwranahan/-nix-terminal-wiki/wiki/#cp)| file1 file2 |Jacob Ranahan| Copy a file and it's contents with a new name | 
+|[grep](https://github.com/jwranahan/-nix-terminal-wiki/wiki/#grep)| keyword file |Jacob Ranahan| Search for a specified pattern of characters and display them | 
+|  |-l  |  | Displays filenames only |    
 |[head](https://github.com/jwranahan/-nix-terminal-wiki/wiki/#head)| file |Jacob Ranahan| This is a different command that links to its position on this wiki page   | 
 |  |-n|  |   |   
-|[help](https://github.com/jwranahan/-nix-terminal-wiki/wiki/#help)| command |Jacob Ranahan| This is a different command that links to its position on this wiki page   | 
-|[history](https://github.com/jwranahan/-nix-terminal-wiki/wiki/#history)|  |Jacob Ranahan| This is a different command that links to its position on this wiki page   | 
-|[less](https://github.com/jwranahan/-nix-terminal-wiki/wiki/#less)| file |Jacob Ranahan| This is a different command that links to its position on this wiki page   | 
+|[help](https://github.com/jwranahan/-nix-terminal-wiki/wiki/#help)| command |Jacob Ranahan| Displays a help page for a specified command | 
+|[history](https://github.com/jwranahan/-nix-terminal-wiki/wiki/#history)|  |Jacob Ranahan| Shows your command line history | 
+|[less](https://github.com/jwranahan/-nix-terminal-wiki/wiki/#less)| file |Jacob Ranahan| Reads through text files one page at a time | 
 |[ls](https://github.com/jwranahan/-nix-terminal-wiki/wiki/#ls)|  |Jacob Ranahan| This is a different command that links to its position on this wiki page   | 
 |  |-a|  |   |   
 |  |-l|  |   |   
