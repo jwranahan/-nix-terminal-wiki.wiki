@@ -67,82 +67,76 @@ You can also use the command to concatenate multiple files and display the resul
 # Cd
 
 ## Flags and Parameters  
-### flag 1  
+### Directory  
 blah blah blah   
  
-### flag 2  
+### No Input 
+more blah blah 
+
+### ~ 
+more blah blah 
+
+### .. 
 more blah blah 
 
 # Chmod
 
 ## Flags and Parameters  
-### flag 1  
+### File/dir
 blah blah blah   
- 
-### flag 2  
-more blah blah 
 
 # Cp
 
 ## Flags and Parameters  
-### flag 1  
+### File 1 file 2  
 blah blah blah   
- 
-### flag 2  
-more blah blah 
 
 # Grep
 
 ## Flags and Parameters  
-### flag 1  
+### Keyword file  
 blah blah blah   
  
-### flag 2  
+### -l 
 more blah blah 
 
 # Head
 
 ## Flags and Parameters  
-### flag 1  
+### file  
 blah blah blah   
  
-### flag 2  
+### -n  
 more blah blah 
 
 # Help
 
 ## Flags and Parameters  
-### flag 1  
+### command 
 blah blah blah   
- 
-### flag 2  
-more blah blah 
 
 # History
 
-## Flags and Parameters  
-### flag 1  
-blah blah blah   
- 
-### flag 2  
-more blah blah 
 
 # Less
 
 ## Flags and Parameters  
-### flag 1  
+### file 
 blah blah blah   
- 
-### flag 2  
-more blah blah 
 
 # Ls
 
 ## Flags and Parameters  
-### flag 1  
+### No input  
 blah blah blah   
  
-### flag 2  
+### -a
+more blah blah 
+
+### -l 
+more blah blah 
+
+### -h 
 more blah blah 
 
 # Mkdir
@@ -157,82 +151,75 @@ more blah blah
 # Mv
 
 ## Flags and Parameters  
-### flag 1  
+### directory 
 blah blah blah   
- 
-### flag 2  
-more blah blah 
+
 
 # Pwd
 
 ## Flags and Parameters  
-### flag 1  
+### No input  
 blah blah blah   
- 
-### flag 2  
-more blah blah 
 
 # Rm
 
 ## Flags and Parameters  
-### flag 1  
+### file  
 blah blah blah   
  
-### flag 2  
+### -r  
 more blah blah 
+
+### fil*e  
+more blah blah 
+
+### *file  
+more blah blah
+
+### file*  
+more blah blah  
 
 # Split
 
 ## Flags and Parameters  
-### flag 1  
+### file 
 blah blah blah   
  
-### flag 2  
+### -b 
+more blah blah 
+
+### -l
 more blah blah 
 
 # Sort
 
 ## Flags and Parameters  
-### flag 1  
+### file
 blah blah blah   
- 
-### flag 2  
-more blah blah 
 
 # Tail
 
 ## Flags and Parameters  
-### flag 1  
+### file 
 blah blah blah   
  
-### flag 2  
+### -n
 more blah blah 
 
 # Touch
 
 ## Flags and Parameters  
-### flag 1  
+### file
 blah blah blah   
  
-### flag 2  
+### -m  
+more blah blah 
+
+### -a
 more blah blah 
 
 # !
-
-## Flags and Parameters  
-### flag 1  
-blah blah blah   
- 
-### flag 2  
-more blah blah 
-
+Here I talk about a different command.
 
 # Who
 Here I talk about a different command.  
- 
-## Flags and Parameters  
-### flag 1  
-blah blah blah   
- 
-### flag 2  
-more blah blah 
