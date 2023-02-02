@@ -121,7 +121,7 @@ The command in action with the flags mentioned above will look as follows:
 # Cp
 Simply put, this command is a copy command. It takes a file and makes an exact copy of it under a different name. If the second file (The destination file) does not exist on execution, it will be created.
 
-## Flags and Parameters  
+## Parameters  
 ### File 1 file 2  
 The command will look and act as follows: 
 
@@ -164,12 +164,12 @@ Allows for specification in the number of lines called.
 # Help
 This command is one of the best ways to find information on a command you have never used before, giving similar results to a man page. A general description for the command is given as well as its flags.
 
-## Flags and Parameters  
+## Parameters  
 ### command 
  Type help and the command you don't know to get information on it. Ex: $help chmod
 
 # History
-
+When you type the history command into the command line, it gives a very large and detailed list of every command executed in the command line.
 
 # Less
 
