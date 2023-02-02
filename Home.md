@@ -162,10 +162,11 @@ Allows for specification in the number of lines called.
 ![headn](https://user-images.githubusercontent.com/72990143/216177402-8d9bef34-47a7-4cdc-bb66-0c7b6298c426.JPG)
 
 # Help
+This command is one of the best ways to find information on a command you have never used before, giving similar results to a man page. A general description for the command is given as well as its flags.
 
 ## Flags and Parameters  
 ### command 
-blah blah blah   
+ Type help and the command you don't know to get information on it. Ex: $help chmod
 
 # History
 
