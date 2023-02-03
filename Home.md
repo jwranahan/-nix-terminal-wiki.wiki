@@ -20,10 +20,10 @@
 |  |-a| Jacob Ranahan | Print all hidden files in directory |   
 |  |-l| Jacob Ranahan | Print more information about each file in the directory |   
 |  |-h| Jacob Ranahan | Prints file sizes in a readable format (kb, mb, gb, etc) |   
-|[mkdir](https://github.com/jwranahan/-nix-terminal-wiki/wiki/#mkdir)| directory |Jacob Ranahan| This is a different command that links to its position on this wiki page   | 
-|[mv](https://github.com/jwranahan/-nix-terminal-wiki/wiki/#mv)| file1 file2 |Jacob Ranahan| This is a different command that links to its position on this wiki page   | 
-|[pwd](https://github.com/jwranahan/-nix-terminal-wiki/wiki/#pwd)|  |Jacob Ranahan| This is a different command that links to its position on this wiki page   | 
-|[rm](https://github.com/jwranahan/-nix-terminal-wiki/wiki/#rm)| file |Jacob Ranahan| This is a different command that links to its position on this wiki page   | 
+|[mkdir](https://github.com/jwranahan/-nix-terminal-wiki/wiki/#mkdir)| directory |Jacob Ranahan| This command allows for the creation of new directories | 
+|[mv](https://github.com/jwranahan/-nix-terminal-wiki/wiki/#mv)| file1 file2 |Jacob Ranahan| This command allows for the movement of files, similar to a cut and paste tool | 
+|[pwd](https://github.com/jwranahan/-nix-terminal-wiki/wiki/#pwd)|  |Jacob Ranahan| This shows your current working directory | 
+|[rm](https://github.com/jwranahan/-nix-terminal-wiki/wiki/#rm)| file |Jacob Ranahan| This command allows for removal of specified components | 
 |  |-r|  |   |   
 |  |fil*e|  |   |   
 |  |*file|  |   |   
