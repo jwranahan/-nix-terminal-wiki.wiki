@@ -38,7 +38,7 @@
 |  |-m|  |   |   
 |  |-a|  |   |   
 |[!](https://github.com/jwranahan/-nix-terminal-wiki/wiki/#!)|  |Jacob Ranahan| This is a different command that links to its position on this wiki page   | 
-|[who](https://github.com/jwranahan/-nix-terminal-wiki/wiki/#who)|  |Jacob Ranahan| This is a different command that links to its position on this wiki page   | 
+|[who](https://github.com/jwranahan/-nix-terminal-wiki/wiki/#who)|  |Jacob Ranahan| This command is one that shows the users in a system | 
 |  |  |  |   |       
  
  
