@@ -172,25 +172,40 @@ This command is one of the best ways to find information on a command you have n
 When you type the history command into the command line, it gives a very large and detailed list of every command executed in the command line.
 
 # Less
+This command is used to read through big text files in a more condensed manner, if you have a whole book stored in a text file like a monster, using less will help you to read that book without having to scroll through the whole file.
 
 ## Flags and Parameters  
 ### file 
-blah blah blah   
+Using the command less [filename] will get you a result that looks like this: 
+
+![less](https://user-images.githubusercontent.com/72990143/218177338-0f1cc8bc-7792-44b7-9d02-647f88809d98.JPG)
+
 
 # Ls
+This is one of the most useful commands, as it tells you what is in your current directory. Think of this command as your eyes, and typing ls will tell you what you can see from where you are.
 
 ## Flags and Parameters  
 ### No input  
-blah blah blah   
+Typing ls will give you a direct reading of the files currently visible in you directory.
+
+![ls](https://user-images.githubusercontent.com/72990143/218177915-474affab-4f6e-4b54-a833-b88afcd7cd36.JPG)
+
  
 ### -a
-more blah blah 
+This flag will allow you to see ALL files inside your directory, including hidden files.
+
+![lsa](https://user-images.githubusercontent.com/72990143/218178006-4b3313c9-399d-47c3-91f5-21d17ef90133.JPG)
+
 
 ### -l 
-more blah blah 
+This flag allows you to see permissions on files inside of your current working directory
+
+![lsl](https://user-images.githubusercontent.com/72990143/218178348-8b7288c4-77b1-4df2-9e07-a559a2c7cb0c.JPG)
+
 
 ### -h 
-more blah blah 
+This allows you to see file sizes in a more readable format 
+
 
 # Mkdir
 
