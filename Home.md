@@ -208,28 +208,36 @@ This allows you to see file sizes in a more readable format
 
 
 # Mkdir
+This command allows for the creation of a new directory inside of wherever you are currently at.
 
 ## Flags and Parameters  
-### flag 1  
-blah blah blah   
- 
-### flag 2  
-more blah blah 
+### filename
+Simply type mkdir [filename] to create your directory
+
+![mkdir](https://user-images.githubusercontent.com/72990143/218178943-b228103b-e633-4424-967a-06aab36d427c.JPG)
+
 
 # Mv
+This command allows for the movement of files similar to how the cut and paste command works in windows, this is useful for directly moving files from one place to another with all the contents of the file included.
 
 ## Flags and Parameters  
 ### directory 
-blah blah blah   
+The way this command works is by typing mv [filename] [directory]
+
+This will move the file to that new directory
+  
+![mv](https://user-images.githubusercontent.com/72990143/218179421-7ba7fc55-fab0-4e1a-9940-4e3b47d27e61.JPG)
 
 
 # Pwd
+This is one of the most simple commands, as all it does is print out what directory you are currently in.
 
 ## Flags and Parameters  
 ### No input  
-blah blah blah   
+pwd is all you need to type, nothing special, nothing worthless either. Just a simple command. It is very hard to mess this one up. 
 
 # Rm
+This command is used to remove specified items from your computer, these items can range from small files to your entire OS, so be careful when using this and ensure you type it our properly.
 
 ## Flags and Parameters  
 ### file  
@@ -268,13 +276,14 @@ This command will sort a specified file's content based on the content located i
 Enter the sort command followed by the file you want to sort to receive output on the command line.
 
 # Tail
+This command is used for looking at the LAST 10 lines of a file, the opposite of the head command.
 
 ## Flags and Parameters  
 ### file 
-blah blah blah   
+Simply type out the command tail [filename] to print out into the command line the last 10 lines of that file   
  
 ### -n
-more blah blah 
+Adding in the -n flag will allow you to specify the exact number of lines you would like to see, ranging from 0-infinity.
 
 # Touch
 Touch is a command that is similar to cat, but instead of creating a file with content, a whole new file without content is created instead. Touch can also be used to modify times accessed on files.
