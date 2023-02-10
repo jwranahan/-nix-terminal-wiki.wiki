@@ -37,7 +37,7 @@
 |[touch](https://github.com/jwranahan/-nix-terminal-wiki/wiki/#touch)| directory |Jacob Ranahan| Creates a new empty file | 
 |  |-m| Jacob Ranahan | Changes the modification time on a file |   
 |  |-a| Jacob Ranahan | Changes access time on a file |   
-|[!](https://github.com/jwranahan/-nix-terminal-wiki/wiki/#!)|  |Jacob Ranahan| This is a different command that links to its position on this wiki page   | 
+|[!](https://github.com/jwranahan/-nix-terminal-wiki/wiki/#!)|  |Jacob Ranahan| I could not find any documentation on this command | 
 |[who](https://github.com/jwranahan/-nix-terminal-wiki/wiki/#who)|  |Jacob Ranahan| This command is one that shows the users in a system | 
 |  |  |  |   |       
  
@@ -262,19 +262,20 @@ blah blah blah
 more blah blah 
 
 # Touch
+Touch is a command that is similar to cat, but instead of creating a file with content, a whole new file without content is created instead. Touch can also be used to modify times accessed on files.
 
 ## Flags and Parameters  
 ### file
-blah blah blah   
+Typing touch [filename] will create an empty file with that name. 
  
 ### -m  
-more blah blah 
+This flag allows for the modification of the files last modified time, this is useful for making it look like you modified this at an earlier time than when you actually modified it, perfect for turning in late assignments with the excuse that you submitted the wrong file.
 
 ### -a
-more blah blah 
+This flag is similar to the -m flag, but instead modifies the time a file was accessed. Useful for making it look like you opened a file earlier that you actually did.
 
 # !
-Here I talk about a different command.
+I was unable to find any documentation about this command, if you have any resources about this please let me know as there were no man pages or guides to tell me what this was.
 
 # Who
 This command is rather simple, it lets you know who is a user on your current machine.
