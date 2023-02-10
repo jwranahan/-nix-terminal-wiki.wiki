@@ -24,7 +24,7 @@
 |[mv](https://github.com/jwranahan/-nix-terminal-wiki/wiki/#mv)| file1 file2 |Jacob Ranahan| This command allows for the movement of files, similar to a cut and paste tool | 
 |[pwd](https://github.com/jwranahan/-nix-terminal-wiki/wiki/#pwd)|  |Jacob Ranahan| This shows your current working directory | 
 |[rm](https://github.com/jwranahan/-nix-terminal-wiki/wiki/#rm)| file |Jacob Ranahan| This command allows for removal of specified components | 
-|  |-r| Jacob Ranahan |   |   
+|  |-r| Jacob Ranahan | Deletes files recursively, as in anything specified with child nodes will also be removed |   
 |  |fil*e| Jacob Ranahan |   |   
 |  |*file| Jacob Ranahan |   |   
 |  |file*| Jacob Ranahan |   |   
@@ -277,4 +277,6 @@ more blah blah
 Here I talk about a different command.
 
 # Who
-Here I talk about a different command.  
+This command is rather simple, it lets you know who is a user on your current machine.
+
+![who](https://user-images.githubusercontent.com/72990143/218142615-1b695f06-0556-4aca-8f0d-8881be777e41.JPG)
