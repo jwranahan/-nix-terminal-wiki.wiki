@@ -24,14 +24,14 @@
 |[mv](https://github.com/jwranahan/-nix-terminal-wiki/wiki/#mv)| file1 file2 |Jacob Ranahan| This command allows for the movement of files, similar to a cut and paste tool | 
 |[pwd](https://github.com/jwranahan/-nix-terminal-wiki/wiki/#pwd)|  |Jacob Ranahan| This shows your current working directory | 
 |[rm](https://github.com/jwranahan/-nix-terminal-wiki/wiki/#rm)| file |Jacob Ranahan| This command allows for removal of specified components | 
-|  |-r|  |   |   
-|  |fil*e|  |   |   
-|  |*file|  |   |   
-|  |file*|  |   |   
-|[split](https://github.com/jwranahan/-nix-terminal-wiki/wiki/#split)| file |Jacob Ranahan| This is a different command that links to its position on this wiki page   | 
-|  |-b|  |   |   
-|  |-l|  |   |   
-|[sort](https://github.com/jwranahan/-nix-terminal-wiki/wiki/#sort)| directory |Jacob Ranahan| This is a different command that links to its position on this wiki page   | 
+|  |-r| Jacob Ranahan |   |   
+|  |fil*e| Jacob Ranahan |   |   
+|  |*file| Jacob Ranahan |   |   
+|  |file*| Jacob Ranahan |   |   
+|[split](https://github.com/jwranahan/-nix-terminal-wiki/wiki/#split)| file |Jacob Ranahan| Split a larger file into a set of smaller files | 
+|  |-b| Jacob Ranahan | Splits file based on a specified size |   
+|  |-l| Jacob Ranahan | Splits files on a per line basis |   
+|[sort](https://github.com/jwranahan/-nix-terminal-wiki/wiki/#sort)| directory |Jacob Ranahan | Sorts a file on the command line based on contents of file | 
 |[tail](https://github.com/jwranahan/-nix-terminal-wiki/wiki/#tail)| file |Jacob Ranahan| This is a different command that links to its position on this wiki page   | 
 |  |-n|  |   |   
 |[touch](https://github.com/jwranahan/-nix-terminal-wiki/wiki/#touch)| directory |Jacob Ranahan| This is a different command that links to its position on this wiki page   | 
@@ -245,10 +245,11 @@ more blah blah
 more blah blah 
 
 # Sort
+This command will sort a specified file's content based on the content located inside the file. If the file is just text, it will be sorted alphabetically, if it is numbered, it is sorted numerically. Your original data is safe and not modified in any way.
 
 ## Flags and Parameters  
 ### file
-blah blah blah   
+Enter the sort command followed by the file you want to sort to receive output on the command line.
 
 # Tail
 
