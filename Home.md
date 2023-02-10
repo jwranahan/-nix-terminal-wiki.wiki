@@ -32,11 +32,11 @@
 |  |-b| Jacob Ranahan | Splits file based on a specified size |   
 |  |-l| Jacob Ranahan | Splits files on a per line basis |   
 |[sort](https://github.com/jwranahan/-nix-terminal-wiki/wiki/#sort)| directory |Jacob Ranahan | Sorts a file on the command line based on contents of file | 
-|[tail](https://github.com/jwranahan/-nix-terminal-wiki/wiki/#tail)| file |Jacob Ranahan| This is a different command that links to its position on this wiki page   | 
-|  |-n|  |   |   
-|[touch](https://github.com/jwranahan/-nix-terminal-wiki/wiki/#touch)| directory |Jacob Ranahan| This is a different command that links to its position on this wiki page   | 
-|  |-m|  |   |   
-|  |-a|  |   |   
+|[tail](https://github.com/jwranahan/-nix-terminal-wiki/wiki/#tail)| file |Jacob Ranahan| Shows the last 10 lines of a file | 
+|  |-n| Jacob Ranahan | Specifies the number of lines to display |   
+|[touch](https://github.com/jwranahan/-nix-terminal-wiki/wiki/#touch)| directory |Jacob Ranahan| Creates a new empty file | 
+|  |-m| Jacob Ranahan | Changes the modification time on a file |   
+|  |-a| Jacob Ranahan | Changes access time on a file |   
 |[!](https://github.com/jwranahan/-nix-terminal-wiki/wiki/#!)|  |Jacob Ranahan| This is a different command that links to its position on this wiki page   | 
 |[who](https://github.com/jwranahan/-nix-terminal-wiki/wiki/#who)|  |Jacob Ranahan| This command is one that shows the users in a system | 
 |  |  |  |   |       
