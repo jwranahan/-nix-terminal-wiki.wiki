@@ -233,16 +233,17 @@ more blah blah
 more blah blah  
 
 # Split
+This command splits the file into smaller files in order to make them more manageable. These files by default will be split by 1000 lines per new file.
 
 ## Flags and Parameters  
 ### file 
-blah blah blah   
+Typing split [filename] with no other flags with divide the file by 1000 lines   
  
 ### -b 
-more blah blah 
+Typing split -b [size] [filename] will split the file based on the size specified. This size can be in kb, mb, or gb.
 
 ### -l
-more blah blah 
+Typing split -l [size] [filename] will split the file by the number of lines you typed. 
 
 # Sort
 This command will sort a specified file's content based on the content located inside the file. If the file is just text, it will be sorted alphabetically, if it is numbered, it is sorted numerically. Your original data is safe and not modified in any way.
