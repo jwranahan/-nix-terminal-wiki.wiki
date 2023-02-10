@@ -25,9 +25,9 @@
 |[pwd](https://github.com/jwranahan/-nix-terminal-wiki/wiki/#pwd)|  |Jacob Ranahan| This shows your current working directory | 
 |[rm](https://github.com/jwranahan/-nix-terminal-wiki/wiki/#rm)| file |Jacob Ranahan| This command allows for removal of specified components | 
 |  |-r| Jacob Ranahan | Deletes files recursively, as in anything specified with child nodes will also be removed |   
-|  |fil*e| Jacob Ranahan |   |   
-|  |*file| Jacob Ranahan |   |   
-|  |file*| Jacob Ranahan |   |   
+|  |fil*e| Jacob Ranahan | I could not find any documentation on this flag |   
+|  |*file| Jacob Ranahan | I could not find any documentation on this flag |   
+|  |file*| Jacob Ranahan | I could not find any documentation on this flag |   
 |[split](https://github.com/jwranahan/-nix-terminal-wiki/wiki/#split)| file |Jacob Ranahan| Split a larger file into a set of smaller files | 
 |  |-b| Jacob Ranahan | Splits file based on a specified size |   
 |  |-l| Jacob Ranahan | Splits files on a per line basis |   
@@ -241,19 +241,19 @@ This command is used to remove specified items from your computer, these items c
 
 ## Flags and Parameters  
 ### file  
-blah blah blah   
+This allows for the removal of one specified file, deleting it and all of its contents.
  
 ### -r  
-more blah blah 
+The -r flag will remove any files or directories that are child nodes (in a tree node structure) of the original specified file. This allows for a quick removal of several files.
 
 ### fil*e  
-more blah blah 
+If you have any information or man pages on this file, I would like to see them so I can modify this page.
 
 ### *file  
-more blah blah
+If you have any information or man pages on this file, I would like to see them so I can modify this page.
 
 ### file*  
-more blah blah  
+If you have any information or man pages on this file, I would like to see them so I can modify this page.
 
 # Split
 This command splits the file into smaller files in order to make them more manageable. These files by default will be split by 1000 lines per new file.
